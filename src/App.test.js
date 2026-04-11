@@ -1,8 +1,13 @@
 import { render, screen } from '@testing-library/react';
 import App from './App';
+import { ExpenseProvider } from './context/ExpenseContext';
 
-test('renders learn react link', () => {
-  render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+test('renders expense tracker', () => {
+  render(
+    <ExpenseProvider>
+      <App />
+    </ExpenseProvider>
+  );
+  const headingElement = screen.getByText(/expense tracker/i);
+  expect(headingElement).toBeInTheDocument();
 });

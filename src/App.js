@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import Balance from "./components/Balance";
 import Summary from "./components/Summary";
 import AddTransaction from "./components/AddTransaction";
@@ -11,6 +12,7 @@ export default function App() {
       <Summary />
       <AddTransaction />
       <TransactionList />
+      <Analytics />
     </div>
   );
 }
